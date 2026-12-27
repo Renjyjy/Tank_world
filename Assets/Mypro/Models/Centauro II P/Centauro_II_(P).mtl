@@ -1,0 +1,135 @@
+newmtl d6fc168c-2285-4948-a1a5-c88a77415b8e
+Kd 1.000 1.000 1.000
+Ks 0.502 0.502 0.502
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/centauro_2_body_c_it_camo_green.jpg
+map_Ks textures/centauro_2_body_n_s.jpg
+map_normal textures/centauro_2_body_n_n.jpg
+map_ao textures/centauro_2_body_ao_ao.jpg
+
+newmtl 7f8f60b4-448d-435e-a6b5-b055d06df2ea
+Kd 1.000 1.000 1.000
+Ks 0.502 0.502 0.502
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/centauro_2_turret_c_it_camo_green.jpg
+map_Ks textures/centauro_2_turret_n_s.jpg
+map_normal textures/centauro_2_turret_n_n.jpg
+map_ao textures/centauro_2_turret_ao_ao.jpg
+
+newmtl 9095bb3d-972e-44ca-b625-41980969934a
+Kd 1.000 1.000 1.000
+Ks 0.502 0.502 0.502
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/centauro_2_alpha_c.jpg
+map_Ks textures/centauro_2_alpha_n_s.jpg
+map_normal textures/centauro_2_alpha_n_n.jpg
+map_ao textures/centauro_2_alpha_ao_ao.jpg
+map_d textures/centauro_2_alpha_c_a.png
+
+newmtl daf76947-c935-4101-992d-c5ebbc18984b
+Kd 1.000 1.000 1.000
+Ks 0.502 0.502 0.502
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/centauro_2_gun_c_it_camo_green.jpg
+map_Ks textures/centauro_2_gun_n_s.jpg
+map_normal textures/centauro_2_gun_n_n.jpg
+map_ao textures/centauro_2_gun_ao_ao.jpg
+
+newmtl 79e01016-7bb3-46d9-aa08-cb08a6ab1e34
+Kd 1.000 1.000 1.000
+Ks 0.502 0.502 0.502
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/smooth_barrel_a_c.jpg
+map_Ks textures/smooth_barrel_a_n_s.jpg
+map_normal textures/smooth_barrel_a_n_n.jpg
+map_ao textures/smooth_barrel_a_n_ao.jpg
+
+newmtl 382e5e70-ed84-493d-9b5f-b97a8335077e
+Kd 1.000 1.000 1.000
+Ks 0.502 0.502 0.502
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/mg_browning_m2hb_c.jpg
+map_Ks textures/mg_browning_m2hb_n_s.jpg
+map_normal textures/mg_browning_m2hb_n_n.jpg
+map_ao textures/mg_browning_m2hb_ao_ao.jpg
+map_d textures/mg_browning_m2hb_c_a.png
+
+newmtl b380169e-3024-4c34-830f-b43777563ec7
+Kd 1.000 1.000 1.000
+Ks 0.502 0.502 0.502
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/centauro_2_body_add_c_it_camo_green.jpg
+map_Ks textures/centauro_2_body_add_n_s.jpg
+map_normal textures/centauro_2_body_add_n_n.jpg
+map_ao textures/centauro_2_body_add_ao_ao.jpg
+
+newmtl c7613cde-979d-4df2-b816-82b85d6b6618
+Kd 1.000 1.000 1.000
+Ks 0.753 0.753 0.753
+Ns 100
+Ke 0.000 0.000 0.000
+map_Kd textures/centauro_2_body_add_c.jpg
+map_Ks textures/centauro_2_body_add_n_s.jpg
+map_normal textures/centauro_2_body_add_n_n.jpg
+map_ao textures/centauro_2_body_add_ao_ao.jpg
+map_Ke textures/centauro_2_body_add_c.jpg
+
+newmtl 39ce295f-de20-45ee-bbea-ae51a5b11f94
+Kd 1.000 1.000 1.000
+Ks 0.502 0.502 0.502
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/headlight_glass_c.jpg
+map_Ks textures/headlight_glass_n_s.jpg
+map_normal textures/headlight_glass_n_n.jpg
+map_ao textures/headlight_glass_n_ao.jpg
+
+newmtl 5b560b41-673d-411a-b83f-441c6449d036
+Kd 0.000 0.000 0.000
+Ks 1.000 1.000 1.000
+Ns 255
+Ke 0.000 0.000 0.000
+d 0.15
+map_Kd textures/headlight_glass_c.jpg
+map_Ks textures/headlight_glass_n_s.jpg
+map_normal textures/headlight_glass_n_n.jpg
+map_d textures/headlight_glass_c_a.png
+
+newmtl 5c05d53c-6901-4294-a24b-ad0ed9290f69
+Kd 1.000 1.000 1.000
+Ks 0.502 0.502 0.502
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/centauro_2_turret_c_it_camo_green.jpg
+map_Ks textures/centauro_2_turret_n_s.jpg
+map_normal textures/centauro_2_turret_n_n.jpg
+map_ao textures/centauro_2_turret_ao_ao.jpg
+
+newmtl 1bc3eba9-05fa-4b06-a5b0-51b8b4c19e48
+Kd 1.000 1.000 1.000
+Ks 0.502 0.502 0.502
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/mg_browning_m2hb_ammo_c.jpg
+map_Ks textures/mg_browning_m2hb_ammo_n_s.jpg
+map_normal textures/mg_browning_m2hb_ammo_n_n.jpg
+map_ao textures/mg_browning_m2hb_ammo_ao_ao.jpg
+map_d textures/mg_browning_m2hb_ammo_c_a.png
+
+newmtl 0f797df8-d1f9-474c-b3b8-25ca35e8a09a
+Kd 1.000 1.000 1.000
+Ks 0.502 0.502 0.502
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/centauro_2_body_c_it_camo_green.jpg
+map_Ks textures/centauro_2_body_n_s.jpg
+map_normal textures/centauro_2_body_n_n.jpg
+map_ao textures/centauro_2_body_ao_ao.jpg
+
