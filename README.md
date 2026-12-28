@@ -81,6 +81,12 @@ Assets/Mypro/
 
 ![战斗场景](Screenshots/gameplay.png)
 
+### 发光子弹特效
+
+开火时枪口生成闪光粒子，子弹采用 Additive 叠加发光材质，呈现发光拖尾弹道：
+
+![发光子弹特效](Screenshots/bullet_glow.gif)
+
 ### 排行榜
 
 ![排行榜](Screenshots/leaderboard.png)
