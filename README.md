@@ -19,6 +19,7 @@
 ## ✨ 技术亮点
 
 - **刚体物理与战斗**：基于 `Rigidbody` 实现坦克移动、转向与炮塔鼠标瞄准；开火冷却、炮弹预制体实例化与碰撞检测。
+- **粒子特效与发光材质**：开火时在枪口动态生成 `MuzzleFlash` 枪口闪光粒子（0.3s 自动销毁），子弹采用 `GlowAdd` Additive 叠加发光材质（蓝/黄双色）+ 光晕贴图 `Emission` 自发光，实现子弹拖尾光效。
 - **平滑摄像机跟随**：通过 `LateUpdate` 合成车体与炮塔朝向，实现自然的三方视角跟随。
 - **敌人 AI**：巡逻敌人遇障反向；进入检测范围后炮塔平滑旋转锁定并开火（固定/移动两类敌人）。
 - **可破坏墙体**：墙体受击自毁 + 碎片爆炸（`FragmentExplosion`）、血包掉落与拾取逻辑。
@@ -40,9 +41,9 @@
 ```
 Assets/Mypro/
 ├── Audio/            # BGM 与音效
-├── Material/         # 材质
+├── Material/         # 材质（含 GlowAdd 发光材质等）
 ├── Models/           # 模型（Centauro II P 坦克、炮塔等）
-├── Prefabs/          # 预制体（坦克、敌人、子弹、碎片、血包等）
+├── Prefabs/          # 预制体（坦克、敌人、发光子弹、枪口闪光、碎片、血包等）
 ├── Scripts/
 │   └── Tank迷宫项目/
 │       ├── Play/              # 玩家坦克、子弹、血量、关卡控制
@@ -52,7 +53,7 @@ Assets/Mypro/
 │       ├── WinZone/           # 通关位置
 │       ├── UI界面管理/        # GameManager、登录菜单、排行榜
 │       └── MusicManager/      # 音乐管理
-├── Texture/          # 贴图
+├── Texture/          # 贴图（含光晕贴图 glow_blue/yellow_256）
 └── Videos/           # 登录背景视频
 ```
 

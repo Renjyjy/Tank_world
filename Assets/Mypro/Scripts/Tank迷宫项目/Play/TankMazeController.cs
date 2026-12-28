@@ -23,6 +23,7 @@ public class TankMazeController : MonoBehaviour
     [Header("炮弹设置")]
     [SerializeField] private Transform muzzlePoint;
     [SerializeField] private GameObject bulletPrefab;
+    [SerializeField] private GameObject muzzleFlashPrefab;
     [SerializeField] private float fireCooldown = 0.2f;
 
     [Header("鼠标灵敏度")]
@@ -32,10 +33,9 @@ public class TankMazeController : MonoBehaviour
     [SerializeField] private Transform cam;
     [SerializeField] private Vector3 camOffset = new Vector3(0, 6.27f, -5);     //相机相对坦克的偏移
     [SerializeField] private Vector3 lookOffset = new Vector3(0, 1.5f, 0);      //相机看向坦克上方一点
-    //[SerializeField] private float distance = 5f;         // 相机到坦克的距离
 
-    //[Header("相机初始视角（相对于目标位置）")]
-    //[SerializeField] private float initialYaw = 0f;       // 初始水平角（180 = 相机在坦克后方）
+
+
 
     private Vector3 originalPos;          //坦克初始位置
     private float nextFireTime = 0f;           //下次允许开火时间
@@ -59,14 +59,6 @@ public class TankMazeController : MonoBehaviour
         //鼠标输入
         moveInput = Input.GetAxis("Vertical");
         turnInput = Input.GetAxis("Horizontal");
-        ////前后移动
-        //if (Mathf.Abs(moveInput) > 0.01f)
-        //{
-        //    float speed = moveInput > 0f ? forwardSpeed : backwardSpeed;
-        //    transform.Translate(Vector3.forward * moveInput * speed * Time.deltaTime, Space.Self);
-        //}
-        ////车身转向
-        //transform.Rotate(Vector3.up, turnInput * turnSpeed * Time.deltaTime, Space.Self);
 
         //==========2.鼠标控制===========
         //炮塔旋转
@@ -148,6 +140,8 @@ public class TankMazeController : MonoBehaviour
         Quaternion spawnRot = barrelRotate.rotation;
 
         Instantiate(bulletPrefab, spawnPos, spawnRot);
+        GameObject flash = Instantiate(muzzleFlashPrefab, spawnPos, spawnRot);
+        Destroy(flash, 0.3f);
 
         //真打出子弹才播炮声（放在判空之后）
         if (MusicManager.Instance != null)
