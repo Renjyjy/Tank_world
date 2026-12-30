@@ -71,6 +71,14 @@ Assets/Mypro/
 4. 打开场景 `Assets/Mypro/Scripts/Tank迷宫项目/TankMaze.unity` 或 `LoginScenes.unity`；
 5. 点击 Play 运行，或通过 `File → Build Settings` 打包 Windows 版本。
 
+## 🎬 演示视频
+
+完整游戏演示（移动、射击、发光弹道、炮塔对战、通关结算）：
+
+[▶ 观看演示视频](https://github.com/Renjyjy/Tank_world/releases/download/v1.0.0/TankMaze_Gameplay_Demo.mp4)
+
+> 也可以到右侧 [Releases](../../releases) 直接下载 `TankMaze_Gameplay_Demo.mp4` 观看。
+
 ## 📷 截图
 
 ### 登录界面
